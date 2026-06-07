@@ -3,3 +3,14 @@ node_modules/
 dist/
 test-results/
 playwright-report/
+
+# Temporary agent scripts
+src/_fetch.ts
+src/_inspect.ts
+src/_inspect2.ts
+src/_inspect3.ts
+src/_move.ts
+src/_finish.ts
+
+# Claude Code local settings
+.claude/
